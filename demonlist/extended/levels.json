@@ -40,6 +40,14 @@
     "demontype": "easy-featured"
   },
   {
+    "name": "XYZ Step",
+    "creator": "Coke",
+    "id_ingame": "110067",
+    "video_id": "https://youtu.be/6Mf5bPZ9Q5Q",
+    "videoavailable": true,
+    "demontype": "easy"
+  },
+  {
     "name": "The Nightmare",
     "creator": "Jax",
     "id_ingame": "13519",
