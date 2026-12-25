@@ -1,5 +1,13 @@
 [
-   {
+  {
+    "name": "The RealistiK",
+    "creator": "SeveranceD",
+    "id_ingame": "13501597",
+    "video_id": "https://youtu.be/dz1RusiYj8M",
+    "videoavailable": true,
+    "demontype": "insane"
+  },
+  {
     "name": "Paranormal",
     "creator": "ZenthicAlpha",
     "id_ingame": "277142",
@@ -71,13 +79,5 @@
     "video_id": "https://medal.tv/games/geometry-dash/clips/nkc7wYuXlC6KhtIFH?invite=cr-MSxTWVEsMzc3NTAyNTMw",
     "videoavailable": true,
     "demontype": "easy"
-  },
-  {
-    "name": "Inferiorem Modum",
-    "creator": "iITechnoDashIi",
-    "id_ingame": "115259677",
-    "video_id": "https://medal.tv/games/geometry-dash/clips/ng5CsYtouK4gF5LIh?invite=cr-MSw1UVgsMzc3NTAyNTMw",
-    "videoavailable": true,
-    "demontype": "easy-featured"
   }
 ]
